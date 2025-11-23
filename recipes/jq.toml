@@ -1,0 +1,20 @@
+[package]
+name = "jq"
+version = "1.7"
+description = "Command-line JSON processor"
+homepage = "https://github.com/jqlang/jq"
+license = "MIT"
+
+[dependencies]
+
+[binary.macos-arm64]
+url = "https://github.com/jqlang/jq/releases/download/jq-1.7/jq-macos-arm64"
+sha256 = "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+
+[binary.macos-x86_64]
+url = "https://github.com/jqlang/jq/releases/download/jq-1.7/jq-macos-amd64"
+sha256 = "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+
+[symlinks]
+jq = "bin/jq"
+

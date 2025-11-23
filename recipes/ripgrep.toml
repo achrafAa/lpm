@@ -1,0 +1,21 @@
+[package]
+name = "ripgrep"
+version = "14.0.0"
+description = "A line-oriented search tool that recursively searches directories for a regex pattern"
+homepage = "https://github.com/BurntSushi/ripgrep"
+license = "MIT"
+
+[dependencies]
+
+[binary.macos-arm64]
+url = "https://github.com/BurntSushi/ripgrep/releases/download/14.0.0/ripgrep-14.0.0-aarch64-apple-darwin.tar.gz"
+sha256 = "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+
+[binary.macos-x86_64]
+url = "https://github.com/BurntSushi/ripgrep/releases/download/14.0.0/ripgrep-14.0.0-x86_64-apple-darwin.tar.gz"
+sha256 = "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+
+[symlinks]
+rg = "rg"
+ripgrep = "rg"
+
